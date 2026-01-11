@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Button Demo</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        #magicButton {
+            background-color: grey;
+            color: red;
+            font-size: 18px;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        #magicButton:hover {
+            opacity: 0.8;
+        }
+
+        #magicButton.clicked {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <button id="magicButton">Click me!</button>
+
+    <script>
+        const button = document.getElementById('magicButton');
+
+        button.addEventListener('click', function() {
+            button.textContent = 'Claude is magic!';
+            button.classList.add('clicked');
+        });
+    </script>
+</body>
+</html>
